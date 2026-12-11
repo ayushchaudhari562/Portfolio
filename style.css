@@ -98,9 +98,6 @@ article ul:not(.chips){padding:12px 0 0 18px}article li{margin-bottom:6px}
 .art svg{display:block;width:100%;fill:none;stroke:var(--ink);stroke-width:2.5}
 .art.dark{background:var(--ink)}.art.dark svg{stroke:var(--lime)}.art.green{background:var(--lime)}.art.yellow{background:var(--yellow)}
 .art text{stroke:none;fill:var(--ink)}.huge{font:68px Anton,sans-serif}.small{font:13px 'JetBrains Mono',monospace}
-.tech{align-self:stretch;display:grid;grid-template-columns:max-content 1fr;gap:6px 10px;margin-bottom:16px;font-size:12px;line-height:1.5}
-.tech dt{justify-self:start;align-self:start;background:var(--lime);border:1.5px solid var(--ink);padding:0 6px;font-weight:700}
-.tech dd{border-bottom:1px dashed #17181c55;padding-bottom:3px;min-width:0;overflow-wrap:anywhere}
 .links{margin-top:auto;display:flex;gap:20px;font-weight:700;margin-bottom:0!important;padding-top:8px}
 
 .counter{text-align:center}

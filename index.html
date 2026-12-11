@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ayush Chaudhari · System Design & Full-Stack Developer</title>
+<meta name="description" content="Portfolio of Ayush Chaudhari, system-design focused full-stack developer, CSE at IIIT Bhagalpur.">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Caveat:wght@500;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<div id="progress"></div>
+<div id="dot"></div><div id="ring"><span></span></div>
+
+<header>
+  <a class="logo" href="#home">AYUSH<i>.C</i></a>
+  <button id="menu" aria-label="Menu" aria-expanded="false">☰</button>
+  <nav>
+    <a href="#home">01 Home</a><a href="#about">02 About</a><a href="#systems">03 Systems</a><a href="#work">04 Work</a><a href="#projects">05 Projects</a><a href="#wins">06 Wins</a><a href="#journey">07 Journey</a><a href="#contact">08 Contact</a>
+  </nav>
+</header>
+
+<main>
+<section id="home">
+  <svg class="rings" viewBox="0 0 960 960" aria-hidden="true">
+    <circle class="thin" cx="480" cy="480" r="395"/>
+    <g class="spin"><circle class="dash" cx="480" cy="480" r="345"/></g>
+    <g class="spin rev"><circle class="thin faint" cx="480" cy="480" r="455"/><path class="arc" d="M130 295A395 395 0 0 1 280 140M825 670A395 395 0 0 1 690 815"/></g>
+  </svg>
+  <p class="hello">HELLO, I'M <b>AYUSH CHAUDHARI</b></p>
+  <h1 aria-label="Portfolio">
+    <span class="row"><span class="l y" style="--r:-4deg">P</span><span class="l k round" style="--r:2deg">O</span><span class="l w" style="--r:-1deg">R</span><span class="l y" style="--r:4deg">T</span></span>
+    <span class="row"><span class="l k" style="--r:3deg">F</span><span class="l w round" style="--r:-3deg">O</span><span class="l k" style="--r:1deg">L</span><span class="l y thinl" style="--r:-2deg">I</span><span class="l w round" style="--r:4deg">O</span></span>
+  </h1>
+  <p class="intro">System Design enthusiast &amp; Full-Stack Developer · CSE @ IIIT Bhagalpur<br>I design systems that stay fast under load, and the interfaces on top of them.</p>
+  <p><a class="btn" href="#projects">SEE MY WORK ↓</a><a class="btn lime" href="#contact">SAY HELLO ↗</a></p>
+
+  <div class="note drag n1" style="--r:-6deg">Design it.<br>Scale it.<br>Ship it. ✓</div>
+  <div class="note drag n2" style="--r:5deg">874K requests/sec on my Go engine ⚡</div>
+  <p class="hand h-left">System Design<small>caching, write-behind,<br>back-pressure…</small></p>
+  <p class="hand h-right">Full-Stack &amp; UI<small>React, Node, Figma,<br>real-time apps…</small></p>
+</section>
+
+<div class="marquee" aria-hidden="true"><div class="track">REACT ✦ NODE ✦ GO ✦ TYPESCRIPT ✦ POSTGRESQL ✦ REDIS ✦ FIGMA ✦ WEBRTC ✦ TAILWIND ✦ DOCKER ✦&nbsp;</div></div>
+
+<section id="about">
+  <h2>About <em>me</em></h2>
+  <div class="cols">
+    <div class="paper reveal" style="--r:-.6deg">
+      <p>I'm a <b>Computer Science undergrad at IIIT Bhagalpur</b> (2025–2029) with a <b>system design</b> bent: I care how a product holds up under load, and how it looks while doing it.</p>
+      <p>I've redesigned an ed-tech platform, built a real-time study app, and pushed a Go server to <mark>874K requests per second</mark>.</p>
+      <p>Interests: Full-Stack Web Development, System Design.</p>
+    </div>
+    <div class="paper reveal" style="--r:.5deg">
+      <h3>Toolbox</h3>
+      <h4>Languages</h4><ul class="chips"><li class="g">TypeScript</li><li class="g">JavaScript</li><li class="g">Go</li><li>C</li><li>C++</li><li>HTML5</li><li>CSS3</li></ul>
+      <h4>Frameworks</h4><ul class="chips"><li class="g">React 19</li><li>Node.js</li><li>Express</li><li>Tailwind CSS</li><li>Framer Motion</li><li>shadcn/ui</li></ul>
+      <h4>Data &amp; APIs</h4><ul class="chips"><li>PostgreSQL</li><li>MongoDB</li><li>Prisma</li><li>REST</li><li>gRPC</li></ul>
+      <h4>Tools</h4><ul class="chips"><li>Git</li><li>GitHub</li><li>Figma</li><li>Vercel</li></ul>
+    </div>
+  </div>
+  <div class="stats">
+    <div class="note drag" style="--r:-5deg">CGPA<strong data-count="8.3">8.3</strong></div>
+    <div class="note drag green" style="--r:4deg">DSA solved<strong data-count="250" data-suffix="+">250+</strong></div>
+    <p class="hand">↑ the short version.<br>Scroll for the proof →</p>
+  </div>
+</section>
+
+<section id="systems">
+  <h2>How I <em>think</em></h2>
+  <p class="lead">System design is where I lean: keep hot reads in memory, push slow writes out of the request path, and plan for what breaks. This is my Go engine.</p>
+  <div class="board reveal" style="--r:0deg">
+    <svg viewBox="0 0 1100 400" role="img" aria-label="Read path: client, Go server, memory cache, Redis, PostgreSQL. Write path: Go server, buffered channel, batched COPY into PostgreSQL.">
+      <path class="wire" id="read" d="M150 110H970"/>
+      <path class="wire" id="write" d="M320 140V300H970V140"/>
+      <g class="box"><rect x="30" y="75" width="120" height="70"/><rect class="hot" x="250" y="75" width="140" height="70"/><rect x="470" y="75" width="130" height="70"/><rect x="680" y="75" width="130" height="70"/><rect x="890" y="75" width="170" height="70"/><rect x="450" y="265" width="190" height="70"/><rect x="710" y="265" width="170" height="70"/></g>
+      <g class="label"><text x="90" y="116">Client</text><text x="320" y="116">Go server</text><text x="535" y="116">L1 memory</text><text x="745" y="116">L2 Redis</text><text x="975" y="116">L3 Postgres</text><text x="545" y="306">200K channel</text><text x="795" y="306">batched COPY</text></g>
+      <g class="cap"><text x="550" y="45">READ PATH · hot keys served at 828K RPS from memory</text><text x="645" y="380">WRITE-BEHIND · 246K rows/sec, 503 shedding when full</text></g>
+      <g class="packets">
+        <circle r="8"><animateMotion dur="2.4s" repeatCount="indefinite"><mpath href="#read"/></animateMotion></circle>
+        <circle r="8"><animateMotion dur="2.4s" begin="-0.8s" repeatCount="indefinite"><mpath href="#read"/></animateMotion></circle>
+        <circle r="8"><animateMotion dur="2.4s" begin="-1.6s" repeatCount="indefinite"><mpath href="#read"/></animateMotion></circle>
+        <circle class="w" r="7"><animateMotion dur="4s" repeatCount="indefinite"><mpath href="#write"/></animateMotion></circle>
+        <circle class="w" r="7"><animateMotion dur="4s" begin="-2s" repeatCount="indefinite"><mpath href="#write"/></animateMotion></circle>
+      </g>
+    </svg>
+  </div>
+</section>
+
+<section id="work">
+  <h2>Where I've <em>worked</em></h2>
+  <div class="cols stagger">
+    <article class="paper reveal" style="--r:-1.2deg">
+      <span class="tag">DEC 2025 – JAN 2026 · REMOTE</span><h3>AdexMedia</h3><b>Frontend Developer &amp; UI Designer</b>
+      <ul><li>Built the complete frontend with HTML, CSS and JavaScript, turning design specs into production-ready components.</li><li>Integrated REST APIs with backend engineers and optimised performance.</li><li>Recognised as core Website Designer in the production release.</li></ul>
+    </article>
+    <article class="paper reveal" style="--r:1.2deg">
+      <span class="tag">2025 · REMOTE</span><h3>CodeSarthi Platform</h3><b>UI/UX Redesigner</b>
+      <ul><li>Redesigned the ed-tech platform end to end: Dashboard, DSA Tracker, Web Dev Courses and Leaderboard.</li><li>Standardised hierarchy, spacing and colour for beginner developers.</li></ul>
+    </article>
+  </div>
+  <p class="hand">pixels → production ✦</p>
+</section>
+
+<section id="projects">
+  <h2>Things I've <em>built</em></h2>
+  <div class="grid">
+    <article class="paper card reveal" style="--r:.7deg">
+      <div class="art dark">
+        <svg viewBox="0 0 366 190"><path d="M40 150C90 150 80 60 150 70S230 160 320 50" stroke-dasharray="7 7"/><g style="fill:#17181c"><path d="M40 150c-30-35-18-56 0-56s30 21 0 56zM150 70c-30-35-18-56 0-56s30 21 0 56zM320 50c-30-35-18-45 0-45s30 10 0 45z"/></g><rect x="205" y="120" width="130" height="48" rx="6"/><path d="M220 138h70M220 153h100"/></svg></div>
+      <span class="tag">2026 · CLIENT PROJECT</span><h3>JTA Sales CRM</h3>
+      <p>Field-sales CRM for Jain Tyres &amp; Automobiles. Salesman and manager apps with GPS check-in, voice notes, follow-ups and live team monitoring. OTP login on its own server, role-based access and an automated backend test suite.</p>
+      <ul class="chips"><li>React Native</li><li>Expo</li><li>TypeScript</li><li>Fastify</li><li>Prisma</li><li>Postgres</li></ul>
+    </article>
+    <article class="paper card reveal" style="--r:-1deg">
+      <a class="art dark" data-cursor="VIEW" href="https://clutch-ayushchaudhari.vercel.app" target="_blank" rel="noopener" aria-label="CLUTCH live demo">
+        <svg viewBox="0 0 366 190"><rect x="30" y="35" width="130" height="90" rx="8"/><rect x="206" y="35" width="130" height="90" rx="8"/><circle cx="95" cy="68" r="16"/><circle cx="271" cy="68" r="16"/><path d="M68 112q27-34 54 0M244 112q27-34 54 0M160 80h46"/><path d="M95 150q88 30 176 0" stroke-dasharray="6 6"/></svg></a>
+      <span class="tag">2026 · REAL-TIME</span><h3>CLUTCH</h3>
+      <p>Collaborative learning platform: peer-to-peer study matchmaking, campus communities and study rooms with WebRTC video and audio.</p>
+      <ul class="chips"><li>React 19</li><li>Node</li><li>Postgres</li><li>Socket.io</li><li>WebRTC</li></ul>
+      <p class="links"><a href="https://clutch-ayushchaudhari.vercel.app" target="_blank" rel="noopener">Live demo ↗</a><a href="https://github.com/ayushchaudhari562/CLUTCH" target="_blank" rel="noopener">GitHub ↗</a></p>
+    </article>
+    <article class="paper card reveal" style="--r:.8deg">
+      <a class="art green" data-cursor="CODE" href="https://github.com/ayushchaudhari562/RPS_sysDG" target="_blank" rel="noopener" aria-label="Engine source code">
+        <svg viewBox="0 0 366 190"><text class="small" x="30" y="42">L1 memory → L2 Redis → L3 Postgres</text><text class="huge" x="28" y="118">874K RPS</text><path d="M28 140h60M28 155h130M28 170h260"/></svg></a>
+      <span class="tag">2026 · SYSTEMS</span><h3>Read &amp; Write-Behind Engine</h3>
+      <p>Tiered Go HTTP server. p50 144 µs, p99 5 ms. 246K rows/sec write-behind pipeline with 0% data loss on shutdown drain.</p>
+      <ul class="chips"><li>Go</li><li>PostgreSQL</li><li>Redis</li><li>Docker</li></ul>
+      <p class="links"><a href="https://github.com/ayushchaudhari562/RPS_sysDG" target="_blank" rel="noopener">GitHub ↗</a></p>
+    </article>
+    <article class="paper card reveal" style="--r:-.6deg">
+      <div class="art yellow">
+        <svg viewBox="0 0 366 190"><path d="M80 190V25h200v165" style="fill:#fff"/><path d="M104 60h110M104 85h150M104 105h150M104 125h100M104 145h140"/><path d="M250 140l60-60 18 18-60 60-24 6z" style="fill:#c6e61c"/></svg></div>
+      <span class="tag">2025 · FULL-STACK</span><h3>Blog Platform</h3>
+      <p>Blogging app with JWT authentication, full CRUD, rich-text editor, REST API and optimised MongoDB schemas.</p>
+      <ul class="chips"><li>React</li><li>Node</li><li>Express</li><li>MongoDB</li><li>JWT</li></ul>
+    </article>
+  </div>
+</section>
+
+<section id="wins">
+  <h2>Wins &amp; <em>problem solving</em></h2>
+  <div class="cols">
+    <div class="counter">
+      <div class="dial"><strong data-count="250" data-suffix="+">250+</strong><span>DSA PROBLEMS SOLVED</span></div>
+      <p><a class="btn" href="https://codeforces.com/profile/ayushchaudharii" target="_blank" rel="noopener">CODEFORCES ↗</a><a class="btn lime" href="https://www.codechef.com/users/free_elite85" target="_blank" rel="noopener">CODECHEF ↗</a><a class="btn" href="https://leetcode.com/ayushchaudhari562" target="_blank" rel="noopener">LEETCODE ↗</a></p>
+    </div>
+    <div class="stack">
+      <article class="paper reveal" style="--r:0deg"><span class="tag">2025 · WINNER</span><h3>Website Development, AlgoZenith</h3>IIIT Bhagalpur</article>
+      <article class="paper reveal" style="--r:.8deg"><span class="tag">2025 · INTERNATIONAL</span><h3>Rank 29 of 372</h3>PeerBridge Mental Health Hackathon</article>
+      <article class="paper reveal" style="--r:-.7deg"><span class="tag">2026–27 · LEADERSHIP</span><h3>DevC Lead</h3>IIIT Bhagalpur</article>
+    </div>
+  </div>
+</section>
+
+<section id="journey">
+  <h2>The <em>journey</em></h2>
+  <div class="road">
+    <svg viewBox="0 0 1300 420" preserveAspectRatio="none" aria-hidden="true">
+      <defs><mask id="draw" maskUnits="userSpaceOnUse" x="0" y="0" width="1300" height="420"><path id="trail" d="M20 390C240 390 240 260 440 260S660 160 820 160S1090 30 1290 30" pathLength="1" fill="none" stroke="#fff" stroke-width="14"/></mask></defs>
+      <path mask="url(#draw)" d="M20 390C240 390 240 260 440 260S660 160 820 160S1090 30 1290 30" fill="none" stroke="#17181c" stroke-width="3" stroke-dasharray="12 10"/>
+    </svg>
+    <div class="note drag s1" style="--r:-4deg"><b>2025</b><br>Joined IIIT Bhagalpur<br>B.Tech CSE</div>
+    <div class="note drag s2 white" style="--r:3deg"><b>2025–26</b><br>First internship work, hackathons, projects</div>
+    <div class="note drag s3 green" style="--r:-3deg"><b>2026–27</b><br>Leading DevC, building systems</div>
+    <div class="note drag s4" style="--r:4deg"><b>2029</b><br>Graduation 🎓<br>(next milestone)</div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="cols">
+    <div>
+      <h2>Let's build<br><em>something.</em></h2>
+      <p>Open to internships, freelance design and development work, and hackathon teams.</p>
+      <p><a class="btn lime" href="mailto:ayushchaudhari562@gmail.com">EMAIL ME ↗</a><a class="btn" href="https://github.com/ayushchaudhari562" target="_blank" rel="noopener">GITHUB ↗</a><a class="btn" href="https://linkedin.com/in/ayush-chaudhari" target="_blank" rel="noopener">LINKEDIN ↗</a></p>
+      <p class="mail">ayushchaudhari562@gmail.com</p>
+    </div>
+    <form class="paper reveal" style="--r:2deg">
+      <h3>Drop a note</h3>
+      <input name="name" placeholder="your name" aria-label="Your name" required>
+      <input name="email" type="email" placeholder="your email" aria-label="Your email" required>
+      <textarea name="message" rows="4" placeholder="message…" aria-label="Message" required></textarea>
+      <button class="btn">SEND ✈</button>
+      <small>Opens your email app with the message filled in.</small>
+    </form>
+  </div>
+</section>
+</main>
+
+<div class="marquee inv" aria-hidden="true"><div class="track">THANKS FOR SCROLLING ✦ © 2026 AYUSH CHAUDHARI ✦ BUILT WITH CARE ✦&nbsp;</div></div>
+<script src="script.js"></script>
+</body>
+</html>
